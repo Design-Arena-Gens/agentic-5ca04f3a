@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subodh Textiles - Logo Design</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            padding-top: 20px;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .logo-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            max-width: 1400px;
+            width: 100%;
+            margin-bottom: 40px;
+        }
+
+        .logo-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .logo-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .logo-title {
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .logo-display {
+            width: 100%;
+            min-height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            background: #f8f9fa;
+            padding: 20px;
+        }
+
+        .logo-svg {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 600;
+            margin-top: auto;
+        }
+
+        .download-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .color-options {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .color-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 3px solid transparent;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .color-btn:hover {
+            transform: scale(1.1);
+            border-color: #333;
+        }
+
+        .color-btn.active {
+            border-color: #333;
+            box-shadow: 0 0 0 2px white, 0 0 0 4px #333;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .logo-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .fabric-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.05;
+            pointer-events: none;
+            background-image: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255,255,255,.1) 10px,
+                rgba(255,255,255,.1) 20px
+            );
+        }
+    </style>
+</head>
+<body>
+    <div class="fabric-pattern"></div>
+
+    <div class="header">
+        <h1>Subodh Textiles</h1>
+        <p>Premium Logo Design Collection</p>
+    </div>
+
+    <div class="logo-container">
+        <!-- Logo Design 1: Modern Minimalist -->
+        <div class="logo-card">
+            <div class="logo-title">Modern Minimalist</div>
+            <div class="logo-display">
+                <svg class="logo-svg" id="logo1" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Fabric weave pattern -->
+                    <defs>
+                        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="80" cy="100" r="50" fill="url(#grad1)" opacity="0.8"/>
+                    <circle cx="80" cy="100" r="40" fill="none" stroke="url(#grad1)" stroke-width="3"/>
+                    <path d="M 60 80 Q 80 70 100 80 T 100 100" stroke="url(#grad1)" stroke-width="2" fill="none"/>
+                    <path d="M 60 100 Q 80 110 100 100 T 100 120" stroke="url(#grad1)" stroke-width="2" fill="none"/>
+                    <text x="140" y="95" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#333">SUBODH</text>
+                    <text x="140" y="120" font-family="Arial, sans-serif" font-size="18" fill="#666" letter-spacing="3">TEXTILES</text>
+                </svg>
+            </div>
+            <div class="color-options">
+                <button class="color-btn active" style="background: linear-gradient(135deg, #667eea, #764ba2);" onclick="changeColor(1, '#667eea', '#764ba2')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #f093fb, #f5576c);" onclick="changeColor(1, '#f093fb', '#f5576c')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #4facfe, #00f2fe);" onclick="changeColor(1, '#4facfe', '#00f2fe')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #43e97b, #38f9d7);" onclick="changeColor(1, '#43e97b', '#38f9d7')"></button>
+            </div>
+            <button class="download-btn" onclick="downloadLogo(1)">Download SVG</button>
+        </div>
+
+        <!-- Logo Design 2: Classic Thread -->
+        <div class="logo-card">
+            <div class="logo-title">Classic Thread</div>
+            <div class="logo-display">
+                <svg class="logo-svg" id="logo2" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Thread spool design -->
+                    <rect x="40" y="60" width="70" height="80" rx="5" fill="url(#grad2)"/>
+                    <ellipse cx="75" cy="60" rx="35" ry="8" fill="#764ba2"/>
+                    <ellipse cx="75" cy="140" rx="35" ry="8" fill="#667eea"/>
+                    <line x1="45" y1="70" x2="105" y2="130" stroke="white" stroke-width="2" opacity="0.5"/>
+                    <line x1="55" y1="70" x2="115" y2="130" stroke="white" stroke-width="2" opacity="0.5"/>
+                    <text x="130" y="95" font-family="Georgia, serif" font-size="36" font-weight="700" fill="#333">Subodh</text>
+                    <text x="130" y="120" font-family="Georgia, serif" font-size="16" fill="#666" letter-spacing="4">TEXTILES</text>
+                    <line x1="130" y1="125" x2="360" y2="125" stroke="url(#grad2)" stroke-width="2"/>
+                </svg>
+            </div>
+            <div class="color-options">
+                <button class="color-btn active" style="background: linear-gradient(135deg, #667eea, #764ba2);" onclick="changeColor(2, '#667eea', '#764ba2')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #fa709a, #fee140);" onclick="changeColor(2, '#fa709a', '#fee140')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #30cfd0, #330867);" onclick="changeColor(2, '#30cfd0', '#330867')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #a8edea, #fed6e3);" onclick="changeColor(2, '#a8edea', '#fed6e3')"></button>
+            </div>
+            <button class="download-btn" onclick="downloadLogo(2)">Download SVG</button>
+        </div>
+
+        <!-- Logo Design 3: Geometric Weave -->
+        <div class="logo-card">
+            <div class="logo-title">Geometric Weave</div>
+            <div class="logo-display">
+                <svg class="logo-svg" id="logo3" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Interwoven hexagons -->
+                    <polygon points="75,50 100,65 100,95 75,110 50,95 50,65" fill="none" stroke="url(#grad3)" stroke-width="4"/>
+                    <polygon points="90,73 105,82 105,102 90,111 75,102 75,82" fill="url(#grad3)" opacity="0.6"/>
+                    <polygon points="60,73 75,82 75,102 60,111 45,102 45,82" fill="url(#grad3)" opacity="0.8"/>
+                    <text x="130" y="90" font-family="Arial, sans-serif" font-size="38" font-weight="900" fill="url(#grad3)">SUBODH</text>
+                    <text x="130" y="115" font-family="Arial, sans-serif" font-size="14" fill="#666" letter-spacing="5">T E X T I L E S</text>
+                </svg>
+            </div>
+            <div class="color-options">
+                <button class="color-btn active" style="background: linear-gradient(135deg, #667eea, #764ba2);" onclick="changeColor(3, '#667eea', '#764ba2')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #ff9a56, #ff6a88);" onclick="changeColor(3, '#ff9a56', '#ff6a88')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #00c6ff, #0072ff);" onclick="changeColor(3, '#00c6ff', '#0072ff')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #f77062, #fe5196);" onclick="changeColor(3, '#f77062', '#fe5196')"></button>
+            </div>
+            <button class="download-btn" onclick="downloadLogo(3)">Download SVG</button>
+        </div>
+
+        <!-- Logo Design 4: Elegant Script -->
+        <div class="logo-card">
+            <div class="logo-title">Elegant Script</div>
+            <div class="logo-display">
+                <svg class="logo-svg" id="logo4" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Decorative frame -->
+                    <rect x="30" y="40" width="340" height="120" rx="10" fill="none" stroke="url(#grad4)" stroke-width="2"/>
+                    <circle cx="50" cy="60" r="8" fill="url(#grad4)"/>
+                    <circle cx="350" cy="60" r="8" fill="url(#grad4)"/>
+                    <circle cx="50" cy="140" r="8" fill="url(#grad4)"/>
+                    <circle cx="350" cy="140" r="8" fill="url(#grad4)"/>
+                    <text x="200" y="95" font-family="'Brush Script MT', cursive" font-size="48" font-weight="400" fill="url(#grad4)" text-anchor="middle" style="font-style: italic;">Subodh</text>
+                    <text x="200" y="125" font-family="Arial, sans-serif" font-size="16" fill="#666" text-anchor="middle" letter-spacing="6">TEXTILES</text>
+                </svg>
+            </div>
+            <div class="color-options">
+                <button class="color-btn active" style="background: linear-gradient(135deg, #667eea, #764ba2);" onclick="changeColor(4, '#667eea', '#764ba2')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #ffecd2, #fcb69f);" onclick="changeColor(4, '#ffecd2', '#fcb69f')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #a1c4fd, #c2e9fb);" onclick="changeColor(4, '#a1c4fd', '#c2e9fb')"></button>
+                <button class="color-btn" style="background: linear-gradient(135deg, #fbc2eb, #a6c1ee);" onclick="changeColor(4, '#fbc2eb', '#a6c1ee')"></button>
+            </div>
+            <button class="download-btn" onclick="downloadLogo(4)">Download SVG</button>
+        </div>
+    </div>
+
+    <script>
+        function changeColor(logoNum, color1, color2) {
+            const svg = document.getElementById(`logo${logoNum}`);
+            const grad = svg.querySelector(`#grad${logoNum}`);
+            const stops = grad.querySelectorAll('stop');
+            stops[0].setAttribute('style', `stop-color:${color1};stop-opacity:1`);
+            stops[1].setAttribute('style', `stop-color:${color2};stop-opacity:1`);
+
+            // Update active state
+            const card = svg.closest('.logo-card');
+            card.querySelectorAll('.color-btn').forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+
+        function downloadLogo(logoNum) {
+            const svg = document.getElementById(`logo${logoNum}`);
+            const svgData = new XMLSerializer().serializeToString(svg);
+            const svgBlob = new Blob([svgData], {type: 'image/svg+xml;charset=utf-8'});
+            const svgUrl = URL.createObjectURL(svgBlob);
+            const downloadLink = document.createElement('a');
+            downloadLink.href = svgUrl;
+            downloadLink.download = `subodh-textiles-logo-${logoNum}.svg`;
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+            document.body.removeChild(downloadLink);
+            URL.revokeObjectURL(svgUrl);
+        }
+    </script>
+</body>
+</html>
